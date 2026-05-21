@@ -1,0 +1,27 @@
+# MATLAB outputs
+*.mat
+*.asv
+*.mex*
+*.fig
+slprj/
+sccprj/
+codegen/
+
+# Audio data (do not redistribute)
+data/
+*.wav
+*.flac
+*.mp3
+
+# Regenerated results
+results/*.mat
+results/figures/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
